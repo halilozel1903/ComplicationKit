@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/ComplicationKit/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/ComplicationKit/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/watchOS-10%2B-000000?logo=apple" alt="watchOS 10+">
   <img src="https://img.shields.io/badge/iOS%20%C2%B7%20macOS-17%2B%20%C2%B7%2014%2B-000000?logo=apple" alt="iOS 17+ and macOS 14+">
   <img src="https://img.shields.io/badge/SPM-compatible-brightgreen" alt="Swift Package Manager">
@@ -61,7 +61,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/ComplicationKit", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/ComplicationKit", from: "1.1.0")
 ]
 ```
 
@@ -215,7 +215,7 @@ Launch it with `-screenshot circular`, `corner`, `rectangular` or `face` to open
 
 ## Requirements
 
-- Xcode 26 or later (Swift 6.2 toolchain)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - watchOS 10+ (iOS 17+ and macOS 14+ are supported too)
 
 ## Contributing
